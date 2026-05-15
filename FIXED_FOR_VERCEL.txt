@@ -1,0 +1,1 @@
+Project cleaned from Cloudflare/Lovable configs and prepared for Vercel deployment.
